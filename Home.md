@@ -1,4 +1,4 @@
-# **Welcome to the Assistive Tech for All Wiki!**# 
+# **Welcome to the Assistive Tech for All Wiki!**
 Welcome to the Assistive Tech for All wiki! This space serves as the central hub for documenting the development, roadmap, and current status of our project. Whether you're a contributor, developer, or user, you'll find all the information you need to understand how this project works and how you can get involved.
 
 Project Roadmap
